@@ -1,14 +1,11 @@
-version: 2.9.0
+version: 2.9.1
 files:
-  - url: DeskCal-Setup-2.9.0.exe
-    sha512: Uvizv4HPXH4QmiSTqqqy0cuMpP/0Kya6WICF4lEuM/YUCWqpzwVsVI/PyYSALJmHUTRuCh8cgrxZaLZL5jSB5Q==
-    size: 76331795
-path: DeskCal-Setup-2.9.0.exe
-sha512: Uvizv4HPXH4QmiSTqqqy0cuMpP/0Kya6WICF4lEuM/YUCWqpzwVsVI/PyYSALJmHUTRuCh8cgrxZaLZL5jSB5Q==
+  - url: DeskCal-Setup-2.9.1.exe
+    sha512: gLxcVB79ZcRpw0MAYFeat8WPV0B4B68X/oQFbX0YeKjmY5GhFWao1xaSbAyMKp45mNIAgR4iFKmLxV+Bw2ESqw==
+    size: 76331995
+path: DeskCal-Setup-2.9.1.exe
+sha512: gLxcVB79ZcRpw0MAYFeat8WPV0B4B68X/oQFbX0YeKjmY5GhFWao1xaSbAyMKp45mNIAgR4iFKmLxV+Bw2ESqw==
 releaseNotes: |
-  시트에서 가져온 일정은 진한 파란색 굵은 글씨
-  가져온 시트 일정 모두 지우기 / 다시 가져오기 (학사일정 시트 연결 창)
-  교시가 적힌 일정이 내 시간표 수업과 겹치면 '수업겹침' 표시
-  다가오는 마감 목록 (메뉴, 휴대폰 위젯 화면)
-  날짜 옆에 공휴일·절기·기념일(환경의 날, 추분 등) 표시
-releaseDate: '2026-12-11T23:03:45.218Z'
+  시트에서 가져온 일정은 그날 칸의 맨 위에 보이게 (완료한 일정은 맨 아래)
+  진한 파란 시트 일정, 되돌리기, 수업겹침, 다가오는 마감, 기념일 표시
+releaseDate: '2026-12-11T23:12:29.568Z'
