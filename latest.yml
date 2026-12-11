@@ -1,11 +1,11 @@
-version: 2.8.1
+version: 2.8.2
 files:
-  - url: DeskCal-Setup-2.8.1.exe
-    sha512: 6D6pe+URjxkT8Ya4jlMUiQtmQ3xoCRibBQAL8wSNpouc9AtbEjVXqYKq+dg+4nKg1SviPQa2mwSliPQ1wHZufQ==
-    size: 76330829
-path: DeskCal-Setup-2.8.1.exe
-sha512: 6D6pe+URjxkT8Ya4jlMUiQtmQ3xoCRibBQAL8wSNpouc9AtbEjVXqYKq+dg+4nKg1SviPQa2mwSliPQ1wHZufQ==
+  - url: DeskCal-Setup-2.8.2.exe
+    sha512: ADM/rEG1tI08HZclEoNwv93xksW1T7+8YWUtHBAa+IRVZDt8hbkmF5vv3VkJQ/Ik8/NSahIzT1YJs1dyKvmJyw==
+    size: 76329114
+path: DeskCal-Setup-2.8.2.exe
+sha512: ADM/rEG1tI08HZclEoNwv93xksW1T7+8YWUtHBAa+IRVZDt8hbkmF5vv3VkJQ/Ik8/NSahIzT1YJs1dyKvmJyw==
 releaseNotes: |
-  보안 강화: 앱 안에 들어 있던 시트 주소와 개인 이름 기본값을 뺌 (내 설정은 그대로 유지)
-  시트 일정을 일반 일정으로(파란 글씨)
-releaseDate: '2026-12-11T22:39:13.173Z'
+  시트 일정: 내 일정과 같거나 비슷한 내용은 가져오지 않음 (띄어쓰기·괄호·느낌표 차이, 앞부분이 같은 긴 제목, 수능=대학수학능력시험 등). 학년·교시 숫자가 다르면 다른 일정으로 봄
+  이미 가져온 것 중 비슷한 내 일정이 있으면 자동으로 뺌
+releaseDate: '2026-12-11T22:52:56.500Z'
