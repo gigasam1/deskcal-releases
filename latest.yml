@@ -1,11 +1,11 @@
-version: 2.9.1
+version: 2.10.0
 files:
-  - url: DeskCal-Setup-2.9.1.exe
-    sha512: gLxcVB79ZcRpw0MAYFeat8WPV0B4B68X/oQFbX0YeKjmY5GhFWao1xaSbAyMKp45mNIAgR4iFKmLxV+Bw2ESqw==
-    size: 76331995
-path: DeskCal-Setup-2.9.1.exe
-sha512: gLxcVB79ZcRpw0MAYFeat8WPV0B4B68X/oQFbX0YeKjmY5GhFWao1xaSbAyMKp45mNIAgR4iFKmLxV+Bw2ESqw==
+  - url: DeskCal-Setup-2.10.0.exe
+    sha512: QH5umGdBeRHnxfeWhdF+uz4veJ7sLg+U+TDlYWiROP1Ai0UmsGlGqLUrUdwnwNQ69+h3V2HPhqNj25oemXG5uA==
+    size: 76338840
+path: DeskCal-Setup-2.10.0.exe
+sha512: QH5umGdBeRHnxfeWhdF+uz4veJ7sLg+U+TDlYWiROP1Ai0UmsGlGqLUrUdwnwNQ69+h3V2HPhqNj25oemXG5uA==
 releaseNotes: |
-  시트에서 가져온 일정은 그날 칸의 맨 위에 보이게 (완료한 일정은 맨 아래)
-  진한 파란 시트 일정, 되돌리기, 수업겹침, 다가오는 마감, 기념일 표시
-releaseDate: '2026-12-11T23:12:29.568Z'
+  주간 계획 인쇄: 한 주 일정을 A4 가로 한 장으로 미리 보고 인쇄하거나 PDF로 저장 (토·일 포함, 완료 일정, 내 수업 시간표 함께 넣기 선택)
+  반복 업무: '매월 첫째 월요일 겸무 신청'처럼 정해 두면 해당 날짜마다 자동으로 들어감 (매주 ○요일, 매월 ○번째 ○요일, 매월 ○일, 매월 마지막 날)
+releaseDate: '2026-12-11T23:25:05.513Z'
