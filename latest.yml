@@ -1,10 +1,10 @@
-version: 2.13.5
+version: 2.13.6
 files:
-  - url: DeskCal-Setup-2.13.5.exe
-    sha512: 6b7tiXd5mT0VvsTxsYlAPdCSl09IhZdg35/OgWxvpFTC2umaVDaGXW2VuUm4Q54cvM9t7FFnyLsi/NRI/XFU9A==
-    size: 76345462
-path: DeskCal-Setup-2.13.5.exe
-sha512: 6b7tiXd5mT0VvsTxsYlAPdCSl09IhZdg35/OgWxvpFTC2umaVDaGXW2VuUm4Q54cvM9t7FFnyLsi/NRI/XFU9A==
+  - url: DeskCal-Setup-2.13.6.exe
+    sha512: Rhj3sLjWf927D+IrOjfSG+tmbn87AKVwaZp8+1OI6S7Wdndor9FoFz2wg9Ww+CQ0+q/EH87xcDxJhvqjJTGPNw==
+    size: 76344156
+path: DeskCal-Setup-2.13.6.exe
+sha512: Rhj3sLjWf927D+IrOjfSG+tmbn87AKVwaZp8+1OI6S7Wdndor9FoFz2wg9Ww+CQ0+q/EH87xcDxJhvqjJTGPNw==
 releaseNotes: |
-  즐겨찾기: 링크마다 '편집 주소'를 넣을 수 있음. 넣으면 카드에 편집 단추가 생겨 누르면 바로 편집 화면이 열림 (카드를 누르면 앱 주소)
-releaseDate: '2026-12-13T09:56:47.734Z'
+  즐겨찾기: 맨 위에 고정돼 있던 기본 영역(예: 폴더 모음)도 손잡이를 끌어 다른 영역과 순서를 바꿀 수 있게 함, 끌어 옮기기가 가끔 멈추던 문제 고침
+releaseDate: '2026-12-13T10:06:15.167Z'
