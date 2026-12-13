@@ -1,10 +1,11 @@
-version: 2.12.2
+version: 2.12.3
 files:
-  - url: DeskCal-Setup-2.12.2.exe
-    sha512: 98NNbHGYFJP3Oh4jZmcm5+KYZzqa7e8saBdPgaVP1aDMtEJtLO6LfejS05Licbcy0M/5QQzMURVhdm2qmn3ztA==
-    size: 76341448
-path: DeskCal-Setup-2.12.2.exe
-sha512: 98NNbHGYFJP3Oh4jZmcm5+KYZzqa7e8saBdPgaVP1aDMtEJtLO6LfejS05Licbcy0M/5QQzMURVhdm2qmn3ztA==
+  - url: DeskCal-Setup-2.12.3.exe
+    sha512: d03pL53zp/21xPAedOoIMr+sAVu++O+Wevjjb7jUk4aOvPU4ijRpzscd903s4uqom5+Cob4Uhqk9L91JLD3zqQ==
+    size: 76342245
+path: DeskCal-Setup-2.12.3.exe
+sha512: d03pL53zp/21xPAedOoIMr+sAVu++O+Wevjjb7jUk4aOvPU4ijRpzscd903s4uqom5+Cob4Uhqk9L91JLD3zqQ==
 releaseNotes: |
-  즐겨찾기 영역 제목 옆에 삭제 단추 추가 (빈 영역은 바로 삭제, 링크가 있으면 영역만 삭제 또는 링크까지 삭제를 고름, 되돌리기 가능)
-releaseDate: '2026-12-13T08:44:48.088Z'
+  즐겨찾기: 자주 여는 앱 줄을 끄고 켤 수 있게 함 (줄 오른쪽 ✕, 다시 켜기는 위쪽 단추)
+  영역 없음 칸도 수정 단추로 이름을 바꿀 수 있게 함 (예: 연결 폴더)
+releaseDate: '2026-12-13T08:51:09.165Z'
