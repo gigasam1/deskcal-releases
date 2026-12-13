@@ -1,10 +1,10 @@
-version: 2.13.2
+version: 2.13.3
 files:
-  - url: DeskCal-Setup-2.13.2.exe
-    sha512: 8G+2GEiG+vqJ2Hc2heMCN/516uVt+/k+ODsvi5xPFBEUg8AW1+yc/3vOBMVDzU6bGY/2k5WCzhhqLs5qVNGfDg==
-    size: 76343781
-path: DeskCal-Setup-2.13.2.exe
-sha512: 8G+2GEiG+vqJ2Hc2heMCN/516uVt+/k+ODsvi5xPFBEUg8AW1+yc/3vOBMVDzU6bGY/2k5WCzhhqLs5qVNGfDg==
+  - url: DeskCal-Setup-2.13.3.exe
+    sha512: RII3OjG+WMOED70+OBwtNQWxtht3sbL6nzEMWIPYWvhpV0FSXR4dD5CY5VQ6CnoijQoYjVku6aMHn0Gr8Suf0g==
+    size: 76345686
+path: DeskCal-Setup-2.13.3.exe
+sha512: RII3OjG+WMOED70+OBwtNQWxtht3sbL6nzEMWIPYWvhpV0FSXR4dD5CY5VQ6CnoijQoYjVku6aMHn0Gr8Suf0g==
 releaseNotes: |
-  컴퓨터를 켜거나 앱을 새로 열면 늘 캘린더 화면으로 시작 (전에 즐겨찾기·오늘·위젯 화면이었어도)
-releaseDate: '2026-12-13T09:41:15.874Z'
+  즐겨찾기 작게 보기: 마우스를 올리면 나오는 단추 4개를 2줄로 작게 모아 아이콘·이름을 가리지 않게 함
+releaseDate: '2026-12-13T09:47:40.351Z'
