@@ -1,10 +1,10 @@
-version: 2.13.1
+version: 2.13.2
 files:
-  - url: DeskCal-Setup-2.13.1.exe
-    sha512: Q4DyT+Kz8zYAlasqb578F22N+NcCvCQ4zu27lIfR6/l6x4bmqxUg4wF3GRxKiwrnwwbjTU2edJhDhdGE4YsnuA==
-    size: 76343919
-path: DeskCal-Setup-2.13.1.exe
-sha512: Q4DyT+Kz8zYAlasqb578F22N+NcCvCQ4zu27lIfR6/l6x4bmqxUg4wF3GRxKiwrnwwbjTU2edJhDhdGE4YsnuA==
+  - url: DeskCal-Setup-2.13.2.exe
+    sha512: 8G+2GEiG+vqJ2Hc2heMCN/516uVt+/k+ODsvi5xPFBEUg8AW1+yc/3vOBMVDzU6bGY/2k5WCzhhqLs5qVNGfDg==
+    size: 76343781
+path: DeskCal-Setup-2.13.2.exe
+sha512: 8G+2GEiG+vqJ2Hc2heMCN/516uVt+/k+ODsvi5xPFBEUg8AW1+yc/3vOBMVDzU6bGY/2k5WCzhhqLs5qVNGfDg==
 releaseNotes: |
-  즐겨찾기 정리: 전체는 아티팩트와 직접 넣은 앱만, 웹사이트·앱 모음·파일·폴더는 각자 칸에서만 보이게 나눔. 다른 칸의 빈 영역이 섞여 보이던 것을 없앰. 칸마다 설명 문구, 그 칸에서 만든 영역·링크는 그 칸에 들어감
-releaseDate: '2026-12-13T09:34:22.710Z'
+  컴퓨터를 켜거나 앱을 새로 열면 늘 캘린더 화면으로 시작 (전에 즐겨찾기·오늘·위젯 화면이었어도)
+releaseDate: '2026-12-13T09:41:15.874Z'
