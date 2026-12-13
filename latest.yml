@@ -1,11 +1,10 @@
-version: 2.11.0
+version: 2.11.1
 files:
-  - url: DeskCal-Setup-2.11.0.exe
-    sha512: Xf60VfVlkFouRX22I+LrpXF0SGMhKGzTF1Va4XqxkRxe7AKhxjdsoLX03NwhcN4Lm3qx+GUHzhQXyj9KO7hH3g==
-    size: 76339335
-path: DeskCal-Setup-2.11.0.exe
-sha512: Xf60VfVlkFouRX22I+LrpXF0SGMhKGzTF1Va4XqxkRxe7AKhxjdsoLX03NwhcN4Lm3qx+GUHzhQXyj9KO7hH3g==
+  - url: DeskCal-Setup-2.11.1.exe
+    sha512: 3VjENzZIPxLPYZrpKOf5ph3jr8N3a3q+V6Hd2Uzr8oxCRe+3EJPLA0DRoNxx4C8u5YfuOYdbtNeVCxzvtKVzag==
+    size: 76338848
+path: DeskCal-Setup-2.11.1.exe
+sha512: 3VjENzZIPxLPYZrpKOf5ph3jr8N3a3q+V6Hd2Uzr8oxCRe+3EJPLA0DRoNxx4C8u5YfuOYdbtNeVCxzvtKVzag==
 releaseNotes: |
-  오늘 한눈에 보기: 오늘 일정, 다가오는 마감, 오늘 수업, 자주 여는 앱, 메모, 날씨를 한 화면에 (메뉴 > 오늘 한눈에 보기)
-  즐겨찾기: 자주 여는 앱과 고정한 앱을 맨 위에, 카드 메모, 주소 점검(열리지 않는 주소 찾기), 백업 저장·불러오기, / 키로 바로 찾기
-releaseDate: '2026-12-13T07:40:04.703Z'
+  즐겨찾기 카드 단추(수정·강조·복사·삭제)를 글자 없이 아이콘으로만 표시 (마우스를 올리면 이름이 보임)
+releaseDate: '2026-12-13T07:49:47.408Z'
