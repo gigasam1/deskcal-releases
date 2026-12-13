@@ -1,10 +1,10 @@
-version: 2.13.6
+version: 2.14.0
 files:
-  - url: DeskCal-Setup-2.13.6.exe
-    sha512: Rhj3sLjWf927D+IrOjfSG+tmbn87AKVwaZp8+1OI6S7Wdndor9FoFz2wg9Ww+CQ0+q/EH87xcDxJhvqjJTGPNw==
-    size: 76344156
-path: DeskCal-Setup-2.13.6.exe
-sha512: Rhj3sLjWf927D+IrOjfSG+tmbn87AKVwaZp8+1OI6S7Wdndor9FoFz2wg9Ww+CQ0+q/EH87xcDxJhvqjJTGPNw==
+  - url: DeskCal-Setup-2.14.0.exe
+    sha512: qORyqmfjmsV8fUXp4zvFsSugJctVEledruPN8Qh+aF5Qut1BEBIyTK+ZeIy1zQrBu4OoGENKK+cjsPu6jbVPzg==
+    size: 76345892
+path: DeskCal-Setup-2.14.0.exe
+sha512: qORyqmfjmsV8fUXp4zvFsSugJctVEledruPN8Qh+aF5Qut1BEBIyTK+ZeIy1zQrBu4OoGENKK+cjsPu6jbVPzg==
 releaseNotes: |
-  즐겨찾기: 맨 위에 고정돼 있던 기본 영역(예: 폴더 모음)도 손잡이를 끌어 다른 영역과 순서를 바꿀 수 있게 함, 끌어 옮기기가 가끔 멈추던 문제 고침
-releaseDate: '2026-12-13T10:06:15.167Z'
+  즐겨찾기를 아티팩트·웹사이트·앱 모음·파일·폴더 네 칸으로 완전히 나눔 (전체 칸 없앰). 칸마다 따로 영역을 만들고 링크를 넣고 고침. 여러 종류가 섞여 있던 영역은 칸별 영역으로 자동으로 나뉨
+releaseDate: '2026-12-13T10:23:35.775Z'
