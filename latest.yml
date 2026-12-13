@@ -1,10 +1,11 @@
-version: 2.11.5
+version: 2.11.6
 files:
-  - url: DeskCal-Setup-2.11.5.exe
-    sha512: 7VAL2zD8YjlciKiV6u9EDmlYDQNJG5QM+PThIaFKYEKINprLSpLJbjfafSBGBmOU+SOZ2SmZRkPSF8u2/ivT2g==
-    size: 76344639
-path: DeskCal-Setup-2.11.5.exe
-sha512: 7VAL2zD8YjlciKiV6u9EDmlYDQNJG5QM+PThIaFKYEKINprLSpLJbjfafSBGBmOU+SOZ2SmZRkPSF8u2/ivT2g==
+  - url: DeskCal-Setup-2.11.6.exe
+    sha512: Av2l1qmzJb+VDn7vLHXd/o1r5sI+XLMSXFujgpaJwltugWW/TB1whCoJgTh0Ams3g7wa7I5zPTioGTyjRKy4RA==
+    size: 76345329
+path: DeskCal-Setup-2.11.6.exe
+sha512: Av2l1qmzJb+VDn7vLHXd/o1r5sI+XLMSXFujgpaJwltugWW/TB1whCoJgTh0Ams3g7wa7I5zPTioGTyjRKy4RA==
 releaseNotes: |
-  달력 칸 너비: 일요일은 평일의 70%, 토요일은 90%로 줄이고 평일 칸을 넓힘
-releaseDate: '2026-12-13T08:01:27.622Z'
+  달력 칸 너비: 일요일 70%, 토요일 90%로 줄이고 평일을 넓힘
+  오늘 한눈에: 메모에 위·아래 단추를 달아 순서를 바꿀 수 있게 함
+releaseDate: '2026-12-13T08:03:04.151Z'
