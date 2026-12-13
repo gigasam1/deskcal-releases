@@ -1,10 +1,11 @@
-version: 2.12.4
+version: 2.13.0
 files:
-  - url: DeskCal-Setup-2.12.4.exe
-    sha512: I3c484VUoW6JgJEj2cKeEh6aGUeBa9NzkBYAEhpiQ8G86NcU8bb7wMWcFIodKVScJPNwLKyvqKGRUOv4bYMAVg==
-    size: 76342053
-path: DeskCal-Setup-2.12.4.exe
-sha512: I3c484VUoW6JgJEj2cKeEh6aGUeBa9NzkBYAEhpiQ8G86NcU8bb7wMWcFIodKVScJPNwLKyvqKGRUOv4bYMAVg==
+  - url: DeskCal-Setup-2.13.0.exe
+    sha512: /JLDdME9bX5sTZbQfu152lx9vEsTW/v5U5coeeh6WeOcoSr9qBoOLNpi1RB/jntr4o7LJLtvp6kif/St/ox7dw==
+    size: 76343273
+path: DeskCal-Setup-2.13.0.exe
+sha512: /JLDdME9bX5sTZbQfu152lx9vEsTW/v5U5coeeh6WeOcoSr9qBoOLNpi1RB/jntr4o7LJLtvp6kif/St/ox7dw==
 releaseNotes: |
-  즐겨찾기·오늘 화면을 연 상태에서도 메뉴와 고르기 창이 화면 맨 앞에 보이게 고침
-releaseDate: '2026-12-13T08:55:38.589Z'
+  즐겨찾기: 영역 제목을 눌러 접고 펼치기, 아이콘과 이름만 보이는 '작게' 보기, '새 앱 넣기'(이름+주소 붙여넣기)
+  일정 제목에 즐겨찾기 이름이 들어 있으면 일정 옆에 바로 여는 단추가 붙음
+releaseDate: '2026-12-13T09:02:03.888Z'
