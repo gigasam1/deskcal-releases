@@ -1,10 +1,11 @@
-version: 2.10.2
+version: 2.11.0
 files:
-  - url: DeskCal-Setup-2.10.2.exe
-    sha512: Sz5mvpq5yPyyOUW5fPU7KiG4RRDutG8+A0QB5kllVneZybT/IeSRxc+SnAaPjttR26Tlx04x4XR4PSEfnwnCXg==
-    size: 76338697
-path: DeskCal-Setup-2.10.2.exe
-sha512: Sz5mvpq5yPyyOUW5fPU7KiG4RRDutG8+A0QB5kllVneZybT/IeSRxc+SnAaPjttR26Tlx04x4XR4PSEfnwnCXg==
+  - url: DeskCal-Setup-2.11.0.exe
+    sha512: Xf60VfVlkFouRX22I+LrpXF0SGMhKGzTF1Va4XqxkRxe7AKhxjdsoLX03NwhcN4Lm3qx+GUHzhQXyj9KO7hH3g==
+    size: 76339335
+path: DeskCal-Setup-2.11.0.exe
+sha512: Xf60VfVlkFouRX22I+LrpXF0SGMhKGzTF1Va4XqxkRxe7AKhxjdsoLX03NwhcN4Lm3qx+GUHzhQXyj9KO7hH3g==
 releaseNotes: |
-  즐겨찾기: 열기 단추를 없애고 수정·강조·복사·삭제 단추로 바꿈 (카드를 누르면 열림). 색으로 강조 추가. 아티팩트·웹사이트·앱 모음·파일·폴더로 나누고 색으로 구분. 지금까지 만든 앱을 아티팩트에 영역별로 정리해 넣음.
-releaseDate: '2026-12-13T07:29:31.407Z'
+  오늘 한눈에 보기: 오늘 일정, 다가오는 마감, 오늘 수업, 자주 여는 앱, 메모, 날씨를 한 화면에 (메뉴 > 오늘 한눈에 보기)
+  즐겨찾기: 자주 여는 앱과 고정한 앱을 맨 위에, 카드 메모, 주소 점검(열리지 않는 주소 찾기), 백업 저장·불러오기, / 키로 바로 찾기
+releaseDate: '2026-12-13T07:40:04.703Z'
