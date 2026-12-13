@@ -1,11 +1,11 @@
-version: 2.11.6
+version: 2.12.0
 files:
-  - url: DeskCal-Setup-2.11.6.exe
-    sha512: Av2l1qmzJb+VDn7vLHXd/o1r5sI+XLMSXFujgpaJwltugWW/TB1whCoJgTh0Ams3g7wa7I5zPTioGTyjRKy4RA==
-    size: 76345329
-path: DeskCal-Setup-2.11.6.exe
-sha512: Av2l1qmzJb+VDn7vLHXd/o1r5sI+XLMSXFujgpaJwltugWW/TB1whCoJgTh0Ams3g7wa7I5zPTioGTyjRKy4RA==
+  - url: DeskCal-Setup-2.12.0.exe
+    sha512: buQiRZ71Zy1WA/OGE1nLfnGkywILUXZ/cURo47z9x62/CzHF1sCnhTLyjyI5FZa+UWwcU05ktlG1VIxkWvVyOg==
+    size: 76342432
+path: DeskCal-Setup-2.12.0.exe
+sha512: buQiRZ71Zy1WA/OGE1nLfnGkywILUXZ/cURo47z9x62/CzHF1sCnhTLyjyI5FZa+UWwcU05ktlG1VIxkWvVyOg==
 releaseNotes: |
-  달력 칸 너비: 일요일 70%, 토요일 90%로 줄이고 평일을 넓힘
-  오늘 한눈에: 메모에 위·아래 단추를 달아 순서를 바꿀 수 있게 함
-releaseDate: '2026-12-13T08:03:04.151Z'
+  시계 옆에 날씨(기온·하늘·최저/최고·미세먼지) 표시, 지역 이름을 누르면 바꿀 수 있음
+  시간표 줄 옆에 오늘·캘린더·즐겨찾기 전환 단추 (숫자 1·2·3 키로도 전환)
+releaseDate: '2026-12-13T08:09:48.491Z'
