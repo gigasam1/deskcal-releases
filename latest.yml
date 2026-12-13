@@ -1,11 +1,10 @@
-version: 2.11.3
+version: 2.11.4
 files:
-  - url: DeskCal-Setup-2.11.3.exe
-    sha512: aBJOqWt6Gs8oKXiYjJnmPRqdtvyM6GYnblpsQk+oC/QzySgn9v4jpoKXy8BPs6djQ4sCJ3/f85lnToLTQv/lIw==
-    size: 76342949
-path: DeskCal-Setup-2.11.3.exe
-sha512: aBJOqWt6Gs8oKXiYjJnmPRqdtvyM6GYnblpsQk+oC/QzySgn9v4jpoKXy8BPs6djQ4sCJ3/f85lnToLTQv/lIw==
+  - url: DeskCal-Setup-2.11.4.exe
+    sha512: wndsOxOIykvENNouvAjzQ+Tm6w44MQziA2JOtbWhgq3w4Lm4j+JVjd6PNw3l8w15k1oDoQyBFyo5kLOfSr5t6A==
+    size: 76344724
+path: DeskCal-Setup-2.11.4.exe
+sha512: wndsOxOIykvENNouvAjzQ+Tm6w44MQziA2JOtbWhgq3w4Lm4j+JVjd6PNw3l8w15k1oDoQyBFyo5kLOfSr5t6A==
 releaseNotes: |
-  즐겨찾기 디자인을 단순하게 바꾸고 영역 이름을 크고 굵게 강조
-  링크 아이콘 고르기: 종류마다 아이콘 30가지로 늘림 (9종류, 270가지)
-releaseDate: '2026-12-13T07:53:58.329Z'
+  즐겨찾기 카드를 한 줄에 7개씩 배치 (열 수는 위쪽에서 바꿀 수 있음)
+releaseDate: '2026-12-13T07:58:32.645Z'
