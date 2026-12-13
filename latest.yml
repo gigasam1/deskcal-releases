@@ -1,10 +1,10 @@
-version: 2.11.4
+version: 2.11.5
 files:
-  - url: DeskCal-Setup-2.11.4.exe
-    sha512: wndsOxOIykvENNouvAjzQ+Tm6w44MQziA2JOtbWhgq3w4Lm4j+JVjd6PNw3l8w15k1oDoQyBFyo5kLOfSr5t6A==
-    size: 76344724
-path: DeskCal-Setup-2.11.4.exe
-sha512: wndsOxOIykvENNouvAjzQ+Tm6w44MQziA2JOtbWhgq3w4Lm4j+JVjd6PNw3l8w15k1oDoQyBFyo5kLOfSr5t6A==
+  - url: DeskCal-Setup-2.11.5.exe
+    sha512: 7VAL2zD8YjlciKiV6u9EDmlYDQNJG5QM+PThIaFKYEKINprLSpLJbjfafSBGBmOU+SOZ2SmZRkPSF8u2/ivT2g==
+    size: 76344639
+path: DeskCal-Setup-2.11.5.exe
+sha512: 7VAL2zD8YjlciKiV6u9EDmlYDQNJG5QM+PThIaFKYEKINprLSpLJbjfafSBGBmOU+SOZ2SmZRkPSF8u2/ivT2g==
 releaseNotes: |
-  즐겨찾기 카드를 한 줄에 7개씩 배치 (열 수는 위쪽에서 바꿀 수 있음)
-releaseDate: '2026-12-13T07:58:32.645Z'
+  달력 칸 너비: 일요일은 평일의 70%, 토요일은 90%로 줄이고 평일 칸을 넓힘
+releaseDate: '2026-12-13T08:01:27.622Z'
