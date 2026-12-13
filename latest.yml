@@ -1,10 +1,10 @@
-version: 2.10.1
+version: 2.10.2
 files:
-  - url: DeskCal-Setup-2.10.1.exe
-    sha512: mXQO1wf4pQ8EIYmqkwHcXc48jWy1KtX2Ql2DOtgZw59e0n9LSyLIFQ8rfbSxjo+w6KDmbLWXHvduY9N6kQ+MPA==
-    size: 76337044
-path: DeskCal-Setup-2.10.1.exe
-sha512: mXQO1wf4pQ8EIYmqkwHcXc48jWy1KtX2Ql2DOtgZw59e0n9LSyLIFQ8rfbSxjo+w6KDmbLWXHvduY9N6kQ+MPA==
+  - url: DeskCal-Setup-2.10.2.exe
+    sha512: Sz5mvpq5yPyyOUW5fPU7KiG4RRDutG8+A0QB5kllVneZybT/IeSRxc+SnAaPjttR26Tlx04x4XR4PSEfnwnCXg==
+    size: 76338697
+path: DeskCal-Setup-2.10.2.exe
+sha512: Sz5mvpq5yPyyOUW5fPU7KiG4RRDutG8+A0QB5kllVneZybT/IeSRxc+SnAaPjttR26Tlx04x4XR4PSEfnwnCXg==
 releaseNotes: |
-  링크 사이드바를 없애고, 즐겨찾기는 따로 만든 '즐겨찾기' 앱에서 씁니다 (메뉴 > 즐겨찾기 앱 열기). 두 곳의 링크 목록은 구글 캘린더로 함께 맞춰집니다.
-releaseDate: '2026-12-13T01:08:47.624Z'
+  즐겨찾기: 열기 단추를 없애고 수정·강조·복사·삭제 단추로 바꿈 (카드를 누르면 열림). 색으로 강조 추가. 아티팩트·웹사이트·앱 모음·파일·폴더로 나누고 색으로 구분. 지금까지 만든 앱을 아티팩트에 영역별로 정리해 넣음.
+releaseDate: '2026-12-13T07:29:31.407Z'
