@@ -1,10 +1,10 @@
-version: 2.13.4
+version: 2.13.5
 files:
-  - url: DeskCal-Setup-2.13.4.exe
-    sha512: 6eI5RPvtVkYI+la0en+u/wFSmZj2QccMDGhnz2m1MPyGUsXH/Jj9Ed5cQNpMEntrLo1I4Mx7dk7PiIIaBzf+MA==
-    size: 76345955
-path: DeskCal-Setup-2.13.4.exe
-sha512: 6eI5RPvtVkYI+la0en+u/wFSmZj2QccMDGhnz2m1MPyGUsXH/Jj9Ed5cQNpMEntrLo1I4Mx7dk7PiIIaBzf+MA==
+  - url: DeskCal-Setup-2.13.5.exe
+    sha512: 6b7tiXd5mT0VvsTxsYlAPdCSl09IhZdg35/OgWxvpFTC2umaVDaGXW2VuUm4Q54cvM9t7FFnyLsi/NRI/XFU9A==
+    size: 76345462
+path: DeskCal-Setup-2.13.5.exe
+sha512: 6b7tiXd5mT0VvsTxsYlAPdCSl09IhZdg35/OgWxvpFTC2umaVDaGXW2VuUm4Q54cvM9t7FFnyLsi/NRI/XFU9A==
 releaseNotes: |
-  즐겨찾기: 웹사이트·앱 모음·파일·폴더 칸의 영역마다 '전체에 보이기' 단추를 두어, 켠 영역은 전체 화면에도 함께 보이게 함
-releaseDate: '2026-12-13T09:53:46.149Z'
+  즐겨찾기: 링크마다 '편집 주소'를 넣을 수 있음. 넣으면 카드에 편집 단추가 생겨 누르면 바로 편집 화면이 열림 (카드를 누르면 앱 주소)
+releaseDate: '2026-12-13T09:56:47.734Z'
