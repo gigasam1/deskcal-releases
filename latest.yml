@@ -1,10 +1,11 @@
-version: 2.14.0
+version: 2.14.1
 files:
-  - url: DeskCal-Setup-2.14.0.exe
-    sha512: qORyqmfjmsV8fUXp4zvFsSugJctVEledruPN8Qh+aF5Qut1BEBIyTK+ZeIy1zQrBu4OoGENKK+cjsPu6jbVPzg==
-    size: 76345892
-path: DeskCal-Setup-2.14.0.exe
-sha512: qORyqmfjmsV8fUXp4zvFsSugJctVEledruPN8Qh+aF5Qut1BEBIyTK+ZeIy1zQrBu4OoGENKK+cjsPu6jbVPzg==
+  - url: DeskCal-Setup-2.14.1.exe
+    sha512: GCSeiKKmCRHqM/MDEYzqeDW05N/nIdClCoLbcCRf9jbvS2ozzqJqmU651GtXxd3EqCeVGCHPoqleTFKzXvCpew==
+    size: 76349977
+path: DeskCal-Setup-2.14.1.exe
+sha512: GCSeiKKmCRHqM/MDEYzqeDW05N/nIdClCoLbcCRf9jbvS2ozzqJqmU651GtXxd3EqCeVGCHPoqleTFKzXvCpew==
 releaseNotes: |
-  즐겨찾기를 아티팩트·웹사이트·앱 모음·파일·폴더 네 칸으로 완전히 나눔 (전체 칸 없앰). 칸마다 따로 영역을 만들고 링크를 넣고 고침. 여러 종류가 섞여 있던 영역은 칸별 영역으로 자동으로 나뉨
-releaseDate: '2026-12-13T10:23:35.775Z'
+  폴더 모음을 아티팩트 칸으로 옮김(순서 바꾸기 가능)
+  파일·폴더 칸: 자주 쓰는 폴더·서식 파일 전용. 탐색기에서 끌어다 놓기, 경로 붙여넣기, 여러 개 넣기 지원. 폴더와 파일을 자동으로 나눠 담고 종류별 아이콘(한글·엑셀·PDF 등)으로 표시
+releaseDate: '2026-12-13T10:39:43.684Z'
