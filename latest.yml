@@ -1,10 +1,10 @@
-version: 2.14.2
+version: 2.15.0
 files:
-  - url: DeskCal-Setup-2.14.2.exe
-    sha512: SL+lF8STpwoHJlg/yLFX4/vVXJfrlIFnnqwcxV3RJi4FrBgUrpCZgjO+tPamIBpDZFtapZbalFnAYoW1zIuy+Q==
-    size: 76347650
-path: DeskCal-Setup-2.14.2.exe
-sha512: SL+lF8STpwoHJlg/yLFX4/vVXJfrlIFnnqwcxV3RJi4FrBgUrpCZgjO+tPamIBpDZFtapZbalFnAYoW1zIuy+Q==
+  - url: DeskCal-Setup-2.15.0.exe
+    sha512: 1ke1hxU2nXjwC65hH2/5i7RECVX9VGdWV6EIP1Y/VSXe3OFYCuLyhBUZ9zfDVW1GMxLrGCRvgmwAsk7hBSA9KA==
+    size: 76355884
+path: DeskCal-Setup-2.15.0.exe
+sha512: 1ke1hxU2nXjwC65hH2/5i7RECVX9VGdWV6EIP1Y/VSXe3OFYCuLyhBUZ9zfDVW1GMxLrGCRvgmwAsk7hBSA9KA==
 releaseNotes: |
-  즐겨찾기 카드 이름을 2줄까지 보여 줘 긴 파일 이름도 끝까지 보이게 함
-releaseDate: '2026-12-17T02:46:32.636Z'
+  새 탭 'AI 한도'(4번 키): 클로드·제미나이·챗GPT·뮤즈·피클 남은 양을 원형 그래프와 초기화까지 남은 시간으로 보여 주고, 15% 이하는 빨간색, 쓰는 속도에 맞춘 작업 나누기 추천과 주간 기록(유지·내리기·해지 판단)을 더함. 앱이 각 사용 페이지를 이 컴퓨터 안에서 읽어 옴
+releaseDate: '2026-12-18T23:14:52.244Z'
