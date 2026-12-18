@@ -1,10 +1,10 @@
-version: 2.15.0
+version: 2.15.1
 files:
-  - url: DeskCal-Setup-2.15.0.exe
-    sha512: 1ke1hxU2nXjwC65hH2/5i7RECVX9VGdWV6EIP1Y/VSXe3OFYCuLyhBUZ9zfDVW1GMxLrGCRvgmwAsk7hBSA9KA==
-    size: 76355884
-path: DeskCal-Setup-2.15.0.exe
-sha512: 1ke1hxU2nXjwC65hH2/5i7RECVX9VGdWV6EIP1Y/VSXe3OFYCuLyhBUZ9zfDVW1GMxLrGCRvgmwAsk7hBSA9KA==
+  - url: DeskCal-Setup-2.15.1.exe
+    sha512: ckCg0CUB7hmx+k0GK27mJDqGC198HQ1H46VCNqTcU8zF55o7cG2+ghXbqdUUeBI/QLJnnFjITqRmWRN/fk/M9Q==
+    size: 76355529
+path: DeskCal-Setup-2.15.1.exe
+sha512: ckCg0CUB7hmx+k0GK27mJDqGC198HQ1H46VCNqTcU8zF55o7cG2+ghXbqdUUeBI/QLJnnFjITqRmWRN/fk/M9Q==
 releaseNotes: |
-  새 탭 'AI 한도'(4번 키): 클로드·제미나이·챗GPT·뮤즈·피클 남은 양을 원형 그래프와 초기화까지 남은 시간으로 보여 주고, 15% 이하는 빨간색, 쓰는 속도에 맞춘 작업 나누기 추천과 주간 기록(유지·내리기·해지 판단)을 더함. 앱이 각 사용 페이지를 이 컴퓨터 안에서 읽어 옴
-releaseDate: '2026-12-18T23:14:52.244Z'
+  AI 한도: 앱을 켜면 1분 뒤, 그 뒤 30분마다, AI 한도 화면을 열 때마다 모든 서비스의 사용량을 자동으로 읽음. 페이지가 불러오는 사용량 숫자를 직접 읽어 더 정확해짐. '모두 로그인' 단추로 로그인 창을 차례로 엶. 한도 도달 문구도 0%로 읽음
+releaseDate: '2026-12-18T23:35:43.389Z'
